@@ -1,74 +1,113 @@
-# Hey, I'm MONZ 👋
+# Hi, I'm MonzSoloDev 👋
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:203a43,100:00d4ff&height=200&section=header&text=MONZ.DEVELOPER&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
+### Aspiring AI Engineer | Developer | Technology Enthusiast
 
-### Aspiring AI Engineer | Linux Enthusiast | Rust Explorer
+I'm a student and developer interested in building software, exploring computer science, and understanding how technology works.
 
-*Building, experimenting, and exploring the world of technology.*
+My long-term goal is to develop expertise in **Computer Science, Artificial Intelligence, and Technology Engineering**, while building practical projects and exploring opportunities in the global technology industry.
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I'm MONZ, an aspiring **AI Engineer** passionate about technology, software development, and open-source projects.
+- 🎓 Currently studying at a vocational high school (SMK).
+- 💻 Interested in Software Engineering and Artificial Intelligence.
+- 🐍 Exploring Python and backend development.
+- 🦀 Interested in Rust and system-level programming.
+- 🐧 Exploring Linux, server infrastructure, and networking.
+- 🤖 Working toward becoming an AI Engineer.
+- 🌏 Interested in international education and technology opportunities.
 
-I enjoy exploring how things work under the hood, experimenting with new technologies, and building tools that solve real-world problems.
+---
 
-- 🤖 Working towards becoming an **AI Engineer**
-- 🐧 Daily driving **Arch Linux**
--  Exploring **Rust**, **Python** and **C**
-- 🧠 Interested in **LLMs, AI Agents, and AI infrastructure**
-- ⚙️ Exploring developer tools, automation, and open-source software
+## 🛠️ Technologies & Interests
 
-## 🛠️ Tech Stack & Tools
+**Programming Languages**
 
-### Operating Systems
+- Python
+- Rust
+- JavaScript
+- C / C++
+- Java
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+**Web Development**
 
-### Programming Languages
+- HTML
+- CSS
+- JavaScript
+- Vue.js
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+**Infrastructure & Tools**
 
-### AI & Development Tools
+- Linux
+- Debian
+- Git
+- GitHub
+- Backend Development
+- API Development
+- Server Administration
 
-![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+*These represent technologies I've explored or am learning, not necessarily technologies I have mastered.*
 
-## 🧠 Areas of Interest
+---
 
-| Field | Interests |
-|---|---|
-| Artificial Intelligence | LLMs, AI Agents, AI Infrastructure |
-| Systems Programming | Rust, Performance, Memory Safety |
-| Linux | Arch Linux, Wayland, Window Managers |
-| Software Engineering | Open Source, Developer Tools |
+## 📂 Featured Repositories
 
-## 📚 Currently Learning
+| Repository | Technology | Description |
+|---|---|---|
+| [PythonMoonAPI](https://github.com/MonzSoloDev/PythonMoonAPI) | Python | Python-based project |
+| [MoonGift](https://github.com/MonzSoloDev/MoonGift) | Python | Open-source project under MIT License |
+| [MonzStoreWebsite](https://github.com/MonzSoloDev/MonzStoreWebsite) | Vue | Website project (private) |
 
-- [] AI Engineering fundamentals
-- [] Large Language Models (LLMs)
-- [] AI Agent development
-- [x] Rust programming
-- [x] AI API integration and gateways
-- [x] System architecture and software engineering
+More projects and experiments will be documented as they develop.
 
-## 📊 GitHub Statistics
+---
+
+## 🎯 Current Focus
+
+- Strengthening programming fundamentals.
+- Improving Computer Science knowledge.
+- Learning backend and API development.
+- Exploring Linux and infrastructure engineering.
+- Building practical software projects.
+- Preparing for a future in Artificial Intelligence.
+
+---
+
+## 🌱 Long-Term Vision
+
+```text
+Computer Science
+       |
+       v
+Software Engineering
+       |
+       v
+Artificial Intelligence
+       |
+       v
+AI Engineering
+       |
+       v
+Technology Entrepreneurship
+```
+
+---
+
+## 📊 GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MonzSoloDev&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MonzSoloDev&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=MonzSoloDev&theme=tokyonight&hide_border=true)
+---
 
-## 🌐 Connect With Me
+## 💡 Philosophy
 
-[![GitHub](https://img.shields.io/badge/GitHub-MonzSoloDev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonzSoloDev)
+> Build things. Understand how they work. Improve them continuously.
+
+I believe real progress comes from consistent learning, practical implementation, and solving problems through technology.
 
 ---
 
-*"Dream big. Build things. Never stop learning."*
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:203a43,100:00d4ff&height=100&section=footer)
+**Thanks for visiting my profile!**
