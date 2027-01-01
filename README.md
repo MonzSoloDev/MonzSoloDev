@@ -1,4 +1,4 @@
-# Hi, I'm MonzSoloDev 👋
+# Hi, I'm MonzDev 👋
 
 ### Aspiring AI Engineer | Developer | Technology Enthusiast
 
@@ -91,14 +91,6 @@ AI Engineering
        v
 Technology Entrepreneurship
 ```
-
----
-
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MonzSoloDev&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MonzSoloDev&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
